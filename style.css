@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+h3{
+    font-size: 20px;
+}
+
+p {
+  font-size: 20px;
+}
+
+/*Topo*/
+#topo {
+  background-color: #040206;
+  padding: 20px 0;
+}
+
+#topo ul {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+#topo ul li {
+  display: inline;
+}
+
+#topo a {
+  color: white;
+  font-size: 28px;
+  margin: 0 35px;
+  text-transform: uppercase;
+}
+
+/*Banner*/
+#banner {
+  background-image: url(img/banner.jpg);
+  background-size: cover;
+  background-position: top center;
+  height: calc(100vh - 74px);
+}
+
+/*Estilizações semelhantes - Seções*/
+#secao-sinopse,
+#secao-canais,
+#secao-temporadas,
+#secao-imagens {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#secao-sinopse div,
+#secao-canais div,
+#secao-temporadas div,
+#secao-imagens div {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+#secao-sinopse h2,
+#secao-canais h2,
+#secao-temporadas h2 {
+  margin-bottom: 50px;
+}
+
+/*Sinopse*/
+#secao-sinopse h2 {
+  margin-top: 30px;
+}
+
+#secao-sinopse p {
+  margin-bottom: 12px;
+}
+
+#secao-canais,
+#secao-imagens,
+#rodape{
+    background-color: #302136;
+    color: #fff;
+}
+
+/*Disponibilidade*/
+#secao-canais img {
+  width: 80%;
+  margin-bottom: 50px;
+  box-shadow: 0 0 10px 3px #fff;
+  border-radius: 5px;
+}
+
+/*Temporadas*/
+#secao-temporadas div{
+    width: 100%;
+    margin-bottom: 40px;
+    background-color: #f0f0f0;
+    min-height: 160px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 0 10px 3px #cac4c4;
+    border-radius: 5px;
+}
+
+#secao-temporadas h3{
+    margin-bottom: 10px;
+}
+
+#secao-temporadas p{
+    font-size: 16px;
+}
+
+/*Imagens*/
+#secao-imagens img{
+    width: 320px;
+    min-height: 220px;
+    margin: 25px 20px;
+    box-shadow: 0 0 10px 3px #fff;
+    border-radius: 5px;
+}
+
+#secao-imagens div{
+    white-space: nowrap;
+    overflow-x: scroll;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+#secao-imagens span{
+    font-size: 20px;
+}
+
+/*Rodape*/
+#rodape{
+    padding: 40px 0;
+    text-align: center;
+    box-shadow: 0 0 8px 2px #fff;
+}
+
+#rodape h3{
+    font-size: 16px;
+}
